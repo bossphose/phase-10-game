@@ -1,0 +1,14 @@
+[project]
+app_name          = "Phase 10"
+main_keyword      = "Phase 10 game"
+short_description = "Phase 10 game is a card game that combines elements of rummy and strategic planning to complete ten unique phases."
+meta_description  = "Explore our comprehensive documentation site for the Phase 10 game. Find a detailed download guide, features overview, and an FAQ section to enhance your gameplay experience."
+release_date      = "2026-04-08"
+
+additional_pages = [
+  "Phase 10 online",
+  "Phase 10 PC game",
+  "Phase 10 Windows 11",
+  "Phase 10 mobile",
+  "Phase 10 app",
+]
